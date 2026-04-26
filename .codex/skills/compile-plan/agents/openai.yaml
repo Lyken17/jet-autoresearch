@@ -1,0 +1,7 @@
+interface:
+  display_name: "Compile Plan"
+  short_description: "Compile a plan file into Python"
+  default_prompt: "Use $compile-plan with the plan file at /absolute/path/to/PLAN.md to generate a single runnable Python workflow file."
+
+policy:
+  allow_implicit_invocation: false
